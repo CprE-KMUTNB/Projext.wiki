@@ -1,18 +1,20 @@
 Preparation for the Project Development
 
 Source Code Control:
+
 : Github
 
 Cloud for App Deployment:
 
 : Heroku
+
 Software Tools and Library
 
 : MongoDB
 
 MongoDB:
-MongoDB เป็น open-source document database โดยเป็
-นฐานข้อมูล แบบ NoSQL คือ ไม่มี relation (ความสัมพันธ์)ของตารางแบบ
+MongoDB เป็น open-source document database โดยเป็น
+ฐานข้อมูล แบบ NoSQL คือ ไม่มี relation (ความสัมพันธ์)ของตารางแบบ
 SQL ทั่วๆไป แต่ะเก็บ
 ข้อมูลเป็นแบบ JSON (JavaScript Object
 Notation) แทน การบันทึกข้อมูล ทุกๆ record ใน MongoDB
