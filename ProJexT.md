@@ -8,9 +8,13 @@ Cloud for App Deployment:
 
 : Heroku
 
-Software Tools and Library
+Software Tools and Library:
 
 : MongoDB
+
+Development Framework:
+
+: Express.js
 
 MongoDB:
 MongoDB เป็น open-source document database โดยเป็น
@@ -41,4 +45,12 @@ Server เอง ทําให้เกิดความเสียเวล
 
 ![4](https://user-images.githubusercontent.com/109776901/184205970-f013ae5c-cf73-4de7-952e-bdc165a04102.jpg)
 
-ภาพ หน้า website Heroku
+ภาพ หน้า webpage Heroku
+
+Express.js
+
+Express.js เป็น Web Application Framework จะมาช่วยในการทำงานฝั่ง Server โดยไม่ต้องไปยุ่งกับภาษาอื่นนอกจาก Javascript สำหรับการ พัฒนา Express.js ในเว็บไซต์จะพูดถึงการใช้ Routing (การกำหนดเส้นทางของระบบ) และ Middleware (การรับส่งข้อมูลของระบบ) สามารถเขียนได้ในรูปแบบ MVC ส่วนการเชื่อมต่อกับฐานข้อมูลสามารถใช้ MongoDB หรือจะใช้ MySql ก็ได้
+
+![Screenshot 2022-08-12 155636](https://user-images.githubusercontent.com/109776901/184322407-fea82726-68fb-4d2e-99a2-080905905ed7.png)
+
+ภาพ webpage ของ express.js
