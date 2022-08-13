@@ -60,7 +60,6 @@ Figma
 สามารถLoginโดยใช้google emailเข้าได้เลย
 ![figma2](https://user-images.githubusercontent.com/101461240/184485763-70fd8cee-62ab-4b5f-83bb-0915d71d1117.png)
 พอLoginเข้ามาเเล้วจะได้หน้าแบบนี้
-
 Figma เป็นโปรแกรมออกแบบ UI ที่สามารถแปลงเป็นโค้ด .css ได้
 
 
