@@ -49,9 +49,10 @@ Heroku
 Server เอง ทําให้เกิดความเสียเวลา และอาจเกิดข้อผิด
 พลาดที่แก้ไขได้ยากจึงนํา heroku มาใช้แก้ปํญหาตรงนี้
 
-![4](https://user-images.githubusercontent.com/109776901/184205970-f013ae5c-cf73-4de7-952e-bdc165a04102.jpg)
+![heroku signup](https://user-images.githubusercontent.com/109776901/184503945-b647ee4e-5de4-4172-8631-f161afe5005b.png)
 
-ภาพ หน้า webpage Heroku
+
+ภาพการ Signup Heroku
 
 ## Figma:
 
@@ -86,7 +87,8 @@ React เป็น Front End Framework ซึ่งเป็น JavaScript Libra
 
 Express.js เป็น Web Application Framework จะมาช่วยในการทำงานฝั่ง Server โดยไม่ต้องไปยุ่งกับภาษาอื่นนอกจาก Javascript สำหรับการ พัฒนา Express.js ในเว็บไซต์จะพูดถึงการใช้ Routing (การกำหนดเส้นทางของระบบ) และ Middleware (การรับส่งข้อมูลของระบบ) สามารถเขียนได้ในรูปแบบ MVC ส่วนการเชื่อมต่อกับฐานข้อมูลสามารถใช้ MongoDB หรือจะใช้ MySql ก็ได้
 
-![Screenshot 2022-08-12 155636](https://user-images.githubusercontent.com/109776901/184322407-fea82726-68fb-4d2e-99a2-080905905ed7.png)
+![Express](https://user-images.githubusercontent.com/109776901/184504060-b8d2b2eb-542d-4078-9017-962a5e1fa5d8.jpg)
 
-ภาพ webpage ของ express.js
+
+ภาพ การติดตั้ง ของ express.js
 
