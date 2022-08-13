@@ -9,6 +9,11 @@ Cloud for App Deployment:
 : Heroku
 
 Software Tools and Library:
+:Figma
+
+:NodeJS
+
+:React
 
 : MongoDB
 
@@ -54,3 +59,9 @@ Express.js เป็น Web Application Framework จะมาช่วยใน
 ![Screenshot 2022-08-12 155636](https://user-images.githubusercontent.com/109776901/184322407-fea82726-68fb-4d2e-99a2-080905905ed7.png)
 
 ภาพ webpage ของ express.js
+
+![nodejs1](https://user-images.githubusercontent.com/101461240/184480825-53276384-dd21-4883-ab4a-e843ad23ee6a.png)
+![nodejs2](https://user-images.githubusercontent.com/101461240/184480833-0666d7d8-60ba-465e-88b3-68ecad83a8b0.png)
+![nodejs3](https://user-images.githubusercontent.com/101461240/184480834-abe0d8f1-9572-471f-87f5-3d493d500f11.png)
+![nodejs4](https://user-images.githubusercontent.com/101461240/184480836-3d7c7a9c-20a0-46b6-9bd4-66d163358114.png)
+NodeJS เป็น JavaScript Runtime ที่ทำให้ JavaScript ที่ปกติเขียนอยู่บนเว็บ ในส่วนของ Front End ให้สามารถใช้งานในส่วนของ Back End หรือ server ได้ ซึ่งตัว NodeJS จะถูกเขียนด้วยภาษา JavaScript
