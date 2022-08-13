@@ -52,6 +52,33 @@ Server เอง ทําให้เกิดความเสียเวล
 
 ภาพ หน้า webpage Heroku
 
+Figma
+
+![figma](https://user-images.githubusercontent.com/101461240/184485434-193858c4-89d8-429f-b1ce-e534ad394bfe.png)
+![figma2](https://user-images.githubusercontent.com/101461240/184485763-70fd8cee-62ab-4b5f-83bb-0915d71d1117.png)
+
+Figma เป็นโปรแกรมออกแบบ UI ที่สามารถแปลงเป็นโค้ด .css ได้
+
+
+NodeJS
+
+![nodejs1](https://user-images.githubusercontent.com/101461240/184480825-53276384-dd21-4883-ab4a-e843ad23ee6a.png)
+![nodejs2](https://user-images.githubusercontent.com/101461240/184480833-0666d7d8-60ba-465e-88b3-68ecad83a8b0.png)
+![nodejs3](https://user-images.githubusercontent.com/101461240/184480834-abe0d8f1-9572-471f-87f5-3d493d500f11.png)
+![nodejs4](https://user-images.githubusercontent.com/101461240/184480836-3d7c7a9c-20a0-46b6-9bd4-66d163358114.png)
+
+NodeJS เป็น JavaScript Runtime ที่ทำให้ JavaScript ที่ปกติเขียนอยู่บนเว็บ ในส่วนของ Front End ให้สามารถใช้งานในส่วนของ Back End หรือ server ได้ ซึ่งตัว NodeJS จะถูกเขียนด้วยภาษา JavaScript
+
+React
+
+![react1](https://user-images.githubusercontent.com/101461240/184482176-52321081-66b2-4f0f-b2b5-5ace2a4edb40.png)
+![react2](https://user-images.githubusercontent.com/101461240/184483544-059236fa-7584-48db-80d6-8fe92566c6ee.png)
+![react3](https://user-images.githubusercontent.com/101461240/184483552-35f695fe-2122-4e59-a121-0ba180409a2f.png)
+![react4](https://user-images.githubusercontent.com/101461240/184483561-5baaa466-8236-4652-8ea3-d61795406962.png)
+
+หากลงสำเร็จจะสามารถใช้คำสั่งnpm startเเล้วจะมีหน้าเว็ปreactขึ้นมาดังรูป
+React เป็น Front End Framework ซึ่งเป็น JavaScript Library ที่ทีม Facebook เป็นคนพัฒนาขึ้นมา และเปิดให้คนทั่วไปนำมาใช้ฟรี
+
 Express.js
 
 Express.js เป็น Web Application Framework จะมาช่วยในการทำงานฝั่ง Server โดยไม่ต้องไปยุ่งกับภาษาอื่นนอกจาก Javascript สำหรับการ พัฒนา Express.js ในเว็บไซต์จะพูดถึงการใช้ Routing (การกำหนดเส้นทางของระบบ) และ Middleware (การรับส่งข้อมูลของระบบ) สามารถเขียนได้ในรูปแบบ MVC ส่วนการเชื่อมต่อกับฐานข้อมูลสามารถใช้ MongoDB หรือจะใช้ MySql ก็ได้
@@ -60,8 +87,3 @@ Express.js เป็น Web Application Framework จะมาช่วยใน
 
 ภาพ webpage ของ express.js
 
-![nodejs1](https://user-images.githubusercontent.com/101461240/184480825-53276384-dd21-4883-ab4a-e843ad23ee6a.png)
-![nodejs2](https://user-images.githubusercontent.com/101461240/184480833-0666d7d8-60ba-465e-88b3-68ecad83a8b0.png)
-![nodejs3](https://user-images.githubusercontent.com/101461240/184480834-abe0d8f1-9572-471f-87f5-3d493d500f11.png)
-![nodejs4](https://user-images.githubusercontent.com/101461240/184480836-3d7c7a9c-20a0-46b6-9bd4-66d163358114.png)
-NodeJS เป็น JavaScript Runtime ที่ทำให้ JavaScript ที่ปกติเขียนอยู่บนเว็บ ในส่วนของ Front End ให้สามารถใช้งานในส่วนของ Back End หรือ server ได้ ซึ่งตัว NodeJS จะถูกเขียนด้วยภาษา JavaScript
