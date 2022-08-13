@@ -56,7 +56,10 @@ Server เอง ทําให้เกิดความเสียเวล
 Figma
 
 ![figma](https://user-images.githubusercontent.com/101461240/184485434-193858c4-89d8-429f-b1ce-e534ad394bfe.png)
+![figma3](https://user-images.githubusercontent.com/101461240/184499671-75df7684-6b28-45f3-9a1d-2cce74790fc8.png)
+สามารถLoginโดยใช้google emailเข้าได้เลย
 ![figma2](https://user-images.githubusercontent.com/101461240/184485763-70fd8cee-62ab-4b5f-83bb-0915d71d1117.png)
+พอLoginเข้ามาเเล้วจะได้หน้าแบบนี้
 
 Figma เป็นโปรแกรมออกแบบ UI ที่สามารถแปลงเป็นโค้ด .css ได้
 
