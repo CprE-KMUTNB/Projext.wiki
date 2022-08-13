@@ -2,25 +2,25 @@ Preparation for the Project Development
 
 Source Code Control:
 
-: Github
+-Github
 
 Cloud for App Deployment:
 
-: Heroku
+-Heroku
 
 Software Tools and Library:
 
-:Figma
+-Figma
 
-:NodeJS
+-NodeJS
 
-:React
+-React
 
-: MongoDB
+-MongoDB
 
 Development Framework:
 
-: Express.js
+-Express.js
 
 MongoDB:
 MongoDB เป็น open-source document database โดยเป็น
