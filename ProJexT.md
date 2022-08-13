@@ -1,14 +1,14 @@
-Preparation for the Project Development
+# **Preparation for the Project Development**
 
-Source Code Control:
+## Source Code Control:
 
 -Github
 
-Cloud for App Deployment:
+## Cloud for App Deployment:
 
 -Heroku
 
-Software Tools and Library:
+## Software Tools and Library:
 
 -Figma
 
